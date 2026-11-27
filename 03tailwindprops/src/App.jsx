@@ -11,7 +11,7 @@ function App() {
   return (
     <>
      <h1 className= 'text-blue-500 bg-amber-100 p-2.5 rounded-b-md'>Vite with tailwind</h1>
-      <Card />
+      <Card username="Divyansh Seth" />
       <Card />
       <Card />
       <Card />

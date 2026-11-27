@@ -1,6 +1,11 @@
 import React from 'react'
 
-function Card() {
+/* Note: One level digging only, so make up objects, etc here using javascript and then pass them as props to the child components. */
+
+function Card({username}) {
+/* best way, give a default value to the props, if not passed from parent component, then it will take the default value. 
+function Card({username = "BOB"}) { */ 
+/* function Card(props) { */
   return (
     <div>
        <div className="mx-auto my-8 w-64 overflow-hidden rounded-xl bg-white text-center shadow-lg">
@@ -10,7 +15,8 @@ function Card() {
     alt="Divyansh Seth profile"
   />
   <div className="p-4">
-    <h2 className="text-xl font-bold text-black">Divyansh Seth</h2>
+    <h2 className="text-xl font-bold text-black">{username || "Alice"}</h2>
+  {/*   <h2 className="text-xl font-bold text-black">{props.username}</h2> */}
     <button className="mt-3 w-full rounded-lg bg-blue-600 py-2 text-white transition-colors hover:bg-blue-700">
    click to see profile
 </button>
