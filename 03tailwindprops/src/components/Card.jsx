@@ -8,7 +8,7 @@ function Card({username = "BOB"}) { */
 /* function Card(props) { */
   return (
     <div>
-       <div className="mx-auto my-8 w-64 overflow-hidden rounded-xl bg-white text-center shadow-lg">
+        <div className="mx-auto w-full max-w-64 overflow-hidden rounded-xl bg-white text-center shadow-lg">
   <img
     className="aspect-square w-full object-cover"
     src="https://images.pexels.com/photos/41299059/pexels-photo-41299059.jpeg"
